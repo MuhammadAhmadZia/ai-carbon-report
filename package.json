@@ -1,0 +1,59 @@
+{
+  "name": "ai-carbon-report",
+  "version": "0.1.0",
+  "description": "Turn your LLM API usage logs into an energy, carbon and water estimate you can put in a sustainability report. Per model, feature and month, with low to high ranges, GHG Protocol Scope 3 category 1 labelling, data-quality shares, a spend-based cross-check and every factor sourced. Reads OpenAI, Anthropic, Gemini, Bedrock, OpenRouter and AI SDK usage.",
+  "type": "module",
+  "bin": {
+    "ai-carbon-report": "bin/ai-carbon-report.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "METHODOLOGY.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "@tgwf/co2": "^0.19.0",
+    "llm-cost-shield": "^0.1.0"
+  },
+  "keywords": [
+    "ai-carbon",
+    "llm-carbon-footprint",
+    "ai-energy",
+    "green-ai",
+    "sustainable-ai",
+    "scope-3",
+    "ghg-protocol",
+    "csrd",
+    "esrs-e1",
+    "carbon-accounting",
+    "openai",
+    "anthropic",
+    "gemini",
+    "water-footprint",
+    "sustainability-reporting"
+  ],
+  "author": "Ahmad Zia (https://www.ahmadzia.com)",
+  "license": "MIT",
+  "homepage": "https://www.ahmadzia.com/tools/ai-carbon-report",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadAhmadZia/ai-carbon-report.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MuhammadAhmadZia/ai-carbon-report/issues"
+  }
+}

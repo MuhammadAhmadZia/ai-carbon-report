@@ -1,0 +1,12 @@
+{
+  "grid": "USA",
+  "providers": {
+    "google": { "grid": "us-central1" },
+    "openai": { "grid": "USA" }
+  },
+  "models": {
+    "my-finetuned-llama": { "activeParamsB": 8 },
+    "acme-internal-model": { "class": "mid" },
+    "vendor-model-with-published-figures": { "whPerOutputToken": 0.0006, "whPerInputToken": 0.00008, "source": "Vendor sustainability report 2026, table 4" }
+  }
+}

@@ -1,0 +1,8 @@
+{"ts": "2026-10-03T09:12:00Z", "model": "gpt-5-mini", "input_tokens": 1450, "output_tokens": 310, "feature": "support-bot"}
+{"ts": "2026-10-03T09:14:10Z", "model": "gpt-5-mini", "input_tokens": 2100, "output_tokens": 180, "cached_tokens": 1024, "feature": "support-bot"}
+{"ts": "2026-10-07T14:01:00Z", "model": "claude-sonnet-4-5", "usage": {"input_tokens": 900, "cache_read_input_tokens": 12000, "cache_creation_input_tokens": 0, "output_tokens": 640}, "feature": "product-copy"}
+{"ts": "2026-10-11T18:20:00Z", "model": "gemini-2.5-flash", "usageMetadata": {"promptTokenCount": 30500, "candidatesTokenCount": 420, "thoughtsTokenCount": 1300}, "feature": "review-summaries"}
+{"ts": "2026-11-02T08:45:00Z", "model": "o3", "usage": {"prompt_tokens": 3200, "completion_tokens": 5200, "completion_tokens_details": {"reasoning_tokens": 4600}}, "feature": "pricing-analysis"}
+{"ts": "2026-11-04T11:30:00Z", "model": "meta-llama/llama-3.3-70b-instruct", "usage": {"prompt_tokens": 800, "completion_tokens": 250, "cost": 0.00031}, "feature": "product-copy"}
+{"ts": "2026-11-05T16:05:00Z", "model": "text-embedding-3-small", "usage": {"prompt_tokens": 64000, "total_tokens": 64000}, "feature": "search-index"}
+{"ts": "2026-11-09T10:10:00Z", "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0", "region": "us-east-1", "usage": {"inputTokens": 1800, "outputTokens": 220, "cacheReadInputTokens": 0, "cacheWriteInputTokens": 0}, "feature": "support-bot"}
