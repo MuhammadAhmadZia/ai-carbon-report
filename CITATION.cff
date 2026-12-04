@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ai-carbon-report: Turn LLM usage logs into an energy, carbon and water report"
+version: 0.1.0
+date-released: "2026-12-17"
+license: MIT
+type: software
+authors:
+  - family-names: Zia
+    given-names: Muhammad Ahmad
+    affiliation: "Department of Computer Science & IT, The University of Lahore"
+    orcid: "https://orcid.org/0000-0002-3208-6246"
+    website: "https://www.ahmadzia.com"
+repository-code: "https://github.com/MuhammadAhmadZia/ai-carbon-report"
+url: "https://www.ahmadzia.com/tools/ai-carbon-report"
+keywords:
+  - ai carbon emissions
+  - carbon footprint of ai
+  - llm energy consumption
+  - ai energy consumption
+  - scope 3 ai
